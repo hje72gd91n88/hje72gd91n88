@@ -5,10 +5,10 @@ A passionate **Front-End Developer** specializing in **React.js** and modern Jav
 ---
 
 ### 🚀 About Me
-- ⚛️ Building component-driven user interfaces using **React.js**.
-- 💻 Expanding my skill set towards **Full-Stack Development** with Node.js.
-- 🐧 Working within a custom **Linux** development environment.
-- 🌐 Multilingual learner passionate about continuous daily growth.
+- Building component-driven user interfaces using **React.js**.
+- Expanding my skill set towards **Full-Stack Development** with Node.js.
+- Working within a custom **Linux** development environment.
+- Multilingual learner passionate about continuous daily growth.
 
 ---
 
