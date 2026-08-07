@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi there, I'm Jamal 👋
 
-<!--
-**hje72gd91n88/hje72gd91n88** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+A passionate **Front-End Developer** specializing in **React.js** and modern JavaScript, dedicated to building responsive, fast, and user-friendly web applications.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+- ⚛️ Building component-driven user interfaces using **React.js**.
+- 💻 Expanding my skill set towards **Full-Stack Development** with Node.js.
+- 🐧 Working within a custom **Linux** development environment.
+- 🌐 Multilingual learner passionate about continuous daily growth.
+
+---
+
+### 🛠️ Tech Stack & Tools
+- **Front-End:** React.js, JavaScript (ES6+), HTML5, CSS3
+- **Tools & Environment:** Git, GitHub, Node.js, Linux Terminal
+
+---
+
+### 📌 Connect with Me
+- **GitHub:** [@div.gmaal](https://github.com/div.gmaal)
+
+---
+*"Continuous learning is the key to mastering software engineering."*
